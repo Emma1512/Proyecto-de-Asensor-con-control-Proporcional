@@ -4,8 +4,6 @@ Trabajo de Laboratorio N°2 de **Sistemas de Control Automático** (Ingeniería 
 
 Control proporcional (P) de la altura de la cabina de una maqueta de ascensor impresa en 3D, usando un Arduino UNO, un sensor ultrasónico HC-SR04 y un puente H L298N. Es la continuación del TL N°1, donde se implementó un control encendido-apagado (On/Off) sobre la misma maqueta.
 
-**Integrantes:** Alvarez Morales Ornella, Bais Nahuel, Fernández Sánchez Blanca, López Camila Marisol, Pietrella Emma
-**Docentes:** Caporaletti Guillermo Federico, Santari Alejandro
 
 ---
 
